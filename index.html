@@ -1,5 +1,140 @@
----
-layout: home
-title: "Akhlaque Ahmad"
-subtitle: "Assistant Scientist @ Indiana University Bloomington"
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akhlaque Ahmad · Graph analytics, GPUs and data systems</title>
+  <meta name="description" content="Akhlaque Ahmad is a Research Scientist at The Ohio State University working on large-scale data systems, graph analytics and high-performance computing." />
+  <meta name="theme-color" content="#0E1116" />
+  <meta property="og:title" content="Akhlaque Ahmad" />
+  <meta property="og:description" content="Graph analytics, GPU algorithms and data systems at scale." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Public+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="graph" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="brand" href="#hero" aria-label="Akhlaque Ahmad, home">
+        <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        Akhlaque Ahmad
+      </a>
+      <nav class="menu" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="menu__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero" data-bg="0">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="where"><span class="pulse" aria-hidden="true"></span>Research Scientist, The Ohio State University</p>
+          <h1>I make <mark>huge graphs</mark> fast to analyze.</h1>
+          <p class="lead">I build GPU algorithms and data systems that find dense structure in very large graphs, and out-of-core systems that outperform in-memory ones.</p>
+          <div class="cta">
+            <a class="btn btn--primary" href="#research">See my research</a>
+            <a class="btn" href="#publications">Publications</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Best Paper</dt><dd>HPDC 2025</dd></div>
+            <div><dt>Venues</dt><dd>VLDB, ICDE, KDD, HPDC</dd></div>
+            <div><dt>Teaching</dt><dd>10+ years, 4 countries</dd></div>
+          </dl>
+        </div>
+        <figure class="photo">
+          <img src="assets/portrait.jpg" alt="Portrait of Akhlaque Ahmad" width="400" height="476" />
+          <figcaption>Columbus, Ohio</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT + NEWS -->
+    <section class="block" id="about" data-bg="0">
+      <div class="wrap split">
+        <h2 class="side">About</h2>
+        <div class="body">
+          <p class="big">I am a researcher and educator specializing in large-scale data systems, graph analytics and high-performance computing.</p>
+          <p>My work spans scalable graph mining, GPU-accelerated algorithms, geospatial analytics and 3D graphics reconstruction. I have contributed to award-winning research on out-of-core spatial joins, developed efficient GPU-based frameworks for subgraph discovery, and explored the intersection of machine learning and big data systems.</p>
+          <p>Alongside research, I bring over a decade of teaching in database systems, algorithms, artificial intelligence and systems programming, with academic appointments in the US, Turkey, Pakistan and Italy.</p>
+          <h3 class="minor">Latest</h3>
+          <ul class="news" data-news></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH with live matrix -->
+    <section class="block block--tint" id="research" data-bg="1">
+      <div class="wrap split">
+        <h2 class="side">Research</h2>
+        <div class="body">
+          <p class="big">Four directions, one goal: making graph and spatial computations fast at scale.</p>
+          <div class="explore">
+            <ol class="themes" data-themes></ol>
+            <figure class="viz" aria-label="Animated adjacency matrix illustrating each research direction">
+              <canvas id="matrix" width="480" height="480"></canvas>
+              <figcaption data-viz-caption>An adjacency matrix: one row and one column per vertex, a filled cell per edge.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="block" id="publications" data-bg="2">
+      <div class="wrap split">
+        <h2 class="side">Publications</h2>
+        <div class="body">
+          <div class="filters" role="group" aria-label="Filter publications" data-filters></div>
+          <ol class="pubs" data-pubs></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="block block--tint" id="experience" data-bg="3">
+      <div class="wrap split">
+        <h2 class="side">Experience</h2>
+        <div class="body">
+          <table class="rows" data-jobs></table>
+          <h3 class="minor">Education</h3>
+          <table class="rows" data-edu></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="block contact" id="contact" data-bg="4">
+      <div class="wrap split">
+        <h2 class="side">Contact</h2>
+        <div class="body">
+          <p class="big">For collaborations, student projects or a hard scaling problem, email me.</p>
+          <a class="email" href="mailto:ahmad.480@osu.edu">ahmad.480@osu.edu</a>
+          <p class="addr">The Ohio State University · Columbus, Ohio</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <span>© <span data-year></span> Akhlaque Ahmad</span>
+      <a href="#hero">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/graph.js"></script>
+  <script src="js/matrix.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
